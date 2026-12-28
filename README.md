@@ -1,5 +1,7 @@
 # Grandparents App (english, spanish)
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for how the pieces fit together.
+
 ## Get started 👋
 1. Install dependencies
 ```bash
